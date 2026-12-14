@@ -1,0 +1,13 @@
+{
+  "edges": [
+    {"knowledge_segment": "Ada and Lee met in Rome.", "related_entities": [
+      {"name": "Ada"}, {"name": "Lee"}, {"name": "Rome"}
+    ]},
+    {"knowledge_segment": "Lee stayed in Rome.", "related_entities": [
+      {"name": "Lee"}, {"name": "Rome"}
+    ]},
+    {"knowledge_segment": "Ada called Lee.", "related_entities": [
+      {"name": "Ada"}, {"name": "Lee"}
+    ]}
+  ]
+}
